@@ -1,5 +1,5 @@
 import express from "express";
-import notes from "./routes/notes.js";
+import notes from "./routes/notesRoutes.js";
 
 const app = express();
 
